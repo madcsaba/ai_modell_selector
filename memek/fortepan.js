@@ -1,12 +1,12 @@
 // Automatikusan generálva (memek/fortepan.mjs a memek/fortepan.json alapján). Ne szerkeszd kézzel.
 // Képek: Fortepan (fortepan.hu), CC BY-SA 3.0. Forrásmegjelölés: Fortepan / adományozó neve.
 window.FORTEPAN = {
- "lekerve": "2026-11-16",
+ "lekerve": "2026-11-23",
  "keresesek": [
   {
    "nev": "modell",
    "tipus": "szo",
-   "osszes": 231,
+   "osszes": 196,
    "kepek": [
     {
      "mid": 2388,
@@ -316,13 +316,12 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Magyarország",
      "cimkek": [
-      "modell",
       "kiállítás",
       "makett",
       "hajómodell",
       "autómodell",
       "modellezés",
-      "manöken",
+      "fotómodell",
       "versenyautó"
      ]
     },
@@ -393,42 +392,6 @@ window.FORTEPAN = {
       "férfi",
       "Budapest",
       "kép a képben"
-     ]
-    },
-    {
-     "mid": 26436,
-     "ev": 1969,
-     "leiras": "Belső-tó. A Palma Gumigyár reklámfotója.",
-     "adomanyozo": "Ferencvárosi Helytörténeti Gyűjtemény",
-     "szerzo": "",
-     "hely": "Tihany, Magyarország",
-     "cimkek": [
-      "reklám",
-      "színes",
-      "gumimatrac",
-      "csónak",
-      "szalmakalap",
-      "modell",
-      "vízpart",
-      "manöken"
-     ]
-    },
-    {
-     "mid": 26438,
-     "ev": 1969,
-     "leiras": "A Palma Gumigyár reklámfotója.",
-     "adomanyozo": "Ferencvárosi Helytörténeti Gyűjtemény",
-     "szerzo": "",
-     "hely": "Magyarország",
-     "cimkek": [
-      "reklám",
-      "hajó",
-      "fürdőruha",
-      "színes",
-      "gumimatrac",
-      "stég",
-      "modell",
-      "vízpart"
      ]
     },
     {
@@ -627,39 +590,6 @@ window.FORTEPAN = {
       "hordó",
       "kötény",
       "daráló"
-     ]
-    },
-    {
-     "mid": 45510,
-     "ev": 1970,
-     "leiras": "síugró sánc. Mamusits Márta és Radnóti Lászlóné manökenek.",
-     "adomanyozo": "Schiffer Pál",
-     "szerzo": "",
-     "hely": "Oslo-Holmenkollen, Norvégia",
-     "cimkek": [
-      "divat",
-      "modell",
-      "síugrás",
-      "síelés",
-      "manöken",
-      "esőkabát"
-     ]
-    },
-    {
-     "mid": 50283,
-     "ev": 1969,
-     "leiras": "Színészek-Újságírók Rangadó (SZÚR), jobbra Korda György énekes.",
-     "adomanyozo": "Nagy Gyula",
-     "szerzo": "",
-     "hely": "Budapest XIV., Magyarország",
-     "cimkek": [
-      "divat",
-      "fürdőruha",
-      "teherautó",
-      "modell",
-      "manöken",
-      "Budapest",
-      "pódiumautó"
      ]
     },
     {
@@ -1098,18 +1028,6 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 85492,
-     "ev": 1970,
-     "leiras": "",
-     "adomanyozo": "Erdei Katalin",
-     "szerzo": "",
-     "hely": "",
-     "cimkek": [
-      "modell",
-      "kémiai kötés"
-     ]
-    },
-    {
      "mid": 87445,
      "ev": 1971,
      "leiras": "Tuileriák kertje, szökőkút.",
@@ -1118,20 +1036,6 @@ window.FORTEPAN = {
      "hely": "Párizs, Franciaország",
      "cimkek": [
       "modellezés"
-     ]
-    },
-    {
-     "mid": 87713,
-     "ev": 1972,
-     "leiras": "Express Diák és Ifjúsági Üdülőtábor, Találkozó-emlékmű (Kucs Béla, 1970.).",
-     "adomanyozo": "Urbán Tamás",
-     "szerzo": "",
-     "hely": "Verőce, Magyarország",
-     "cimkek": [
-      "modell",
-      "szobor",
-      "manöken",
-      "napozás"
      ]
     },
     {
@@ -1255,19 +1159,6 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 89266,
-     "ev": 1979,
-     "leiras": "Veress Endre utca - Páfrány utca sarok, a Mecseki Ércbányászati Vállalat Autómodellező Klubjának pályája, az I. Magyar Rádióirányítású Autómodell Bajnokság 1979 október 15-16-án.",
-     "adomanyozo": "Urbán Tamás",
-     "szerzo": "",
-     "hely": "Pécs, Magyarország",
-     "cimkek": [
-      "modell",
-      "autómodell",
-      "versenyautó"
-     ]
-    },
-    {
      "mid": 89267,
      "ev": 1979,
      "leiras": "Veress Endre utca - Páfrány utca sarok, a Mecseki Ércbányászati Vállalat Autómodellező Klubjának pályája, az I. Magyar Rádióirányítású Autómodell Bajnokság 1979 október 15-16-án.",
@@ -1276,25 +1167,11 @@ window.FORTEPAN = {
      "hely": "Pécs, Magyarország",
      "cimkek": [
       "verseny",
-      "modell",
       "autómodell",
       "rajtszám",
       "modellezés",
       "zsebredugott kéz",
       "karba tett kéz",
-      "versenyautó"
-     ]
-    },
-    {
-     "mid": 89268,
-     "ev": 1979,
-     "leiras": "Veress Endre utca - Páfrány utca sarok, a Mecseki Ércbányászati Vállalat Autómodellező Klubjának pályája, az I. Magyar Rádióirányítású Autómodell Bajnokság 1979 október 15-16-án.",
-     "adomanyozo": "Urbán Tamás",
-     "szerzo": "",
-     "hely": "Pécs, Magyarország",
-     "cimkek": [
-      "modell",
-      "autómodell",
       "versenyautó"
      ]
     },
@@ -1316,21 +1193,6 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 111773,
-     "ev": 1957,
-     "leiras": "Hámán Kató emlékművének terve Kirchmayer Károly szobrászművész műtermében. Az emlékművet 1950-ben állították fel a Nyugati pályaudvar indulási oldalánál.",
-     "adomanyozo": "Bauer Sándor",
-     "szerzo": "",
-     "hely": "Magyarország",
-     "cimkek": [
-      "politika",
-      "modell",
-      "makett",
-      "Hámán Kató-ábrázolás",
-      "műterem"
-     ]
-    },
-    {
      "mid": 113558,
      "ev": 1958,
      "leiras": "Kirchmayer Károly szobrászművész műterme.",
@@ -1349,103 +1211,6 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 113873,
-     "ev": 1959,
-     "leiras": "Glatz Henrik utca, Motel. Dévényi Cecília színművésznő, koreográfus.",
-     "adomanyozo": "Bauer Sándor",
-     "szerzo": "",
-     "hely": "Siófok, Magyarország",
-     "cimkek": [
-      "reklám",
-      "modell",
-      "nő",
-      "manöken",
-      "pöttyös ruha",
-      "fürdőruha",
-      "naptár",
-      "pin-up"
-     ]
-    },
-    {
-     "mid": 117049,
-     "ev": 1958,
-     "leiras": "a Duna a Széchenyi Lánchíd közelében, divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest, Magyarország",
-     "cimkek": [
-      "kesztyű",
-      "modell",
-      "gőzhajó",
-      "táska",
-      "Szabadság/Zsófia/Zsófia herczegnő hajó",
-      "nyári ruha",
-      "manöken"
-     ]
-    },
-    {
-     "mid": 117050,
-     "ev": 1958,
-     "leiras": "a Duna a Széchenyi Lánchíd közelében, divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest, Magyarország",
-     "cimkek": [
-      "modell",
-      "lány",
-      "nyári ruha",
-      "manöken",
-      "mentőöv"
-     ]
-    },
-    {
-     "mid": 117051,
-     "ev": 1958,
-     "leiras": "divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest, Magyarország",
-     "cimkek": [
-      "fürdőruha",
-      "modell",
-      "filmkamera",
-      "manöken"
-     ]
-    },
-    {
-     "mid": 117052,
-     "ev": 1958,
-     "leiras": "a Duna a Hajógyári-sziget közelében. Divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest III., Magyarország",
-     "cimkek": [
-      "matróz",
-      "modell",
-      "Budapest",
-      "nyári ruha",
-      "manöken",
-      "szőkehajú"
-     ]
-    },
-    {
-     "mid": 117053,
-     "ev": 1958,
-     "leiras": "a Duna a Margit híd közelében, jobbra a Vidra utca - Árpád fejedelem útja sarkán a Reuma (később Budai Irgalmasrendi) Kórház. Divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest II., Magyarország",
-     "cimkek": [
-      "fürdőruha",
-      "modell",
-      "filmkamera",
-      "Budapest",
-      "manöken",
-      "mentőöv",
-      "szőkehajú"
-     ]
-    },
-    {
      "mid": 117365,
      "ev": 1958,
      "leiras": "",
@@ -1459,7 +1224,7 @@ window.FORTEPAN = {
       "hajviselet",
       "bross",
       "képkeret",
-      "manöken",
+      "fotómodell",
       "szőkehajú"
      ]
     },
@@ -1476,7 +1241,7 @@ window.FORTEPAN = {
       "modell",
       "fejkendő",
       "képkeret",
-      "manöken",
+      "fotómodell",
       "szőkehajú"
      ]
     },
@@ -1917,20 +1682,6 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 128434,
-     "ev": 1968,
-     "leiras": "",
-     "adomanyozo": "Bauer Sándor",
-     "szerzo": "",
-     "hely": "",
-     "cimkek": [
-      "modell",
-      "makett",
-      "vasútmodell",
-      "televíziózás"
-     ]
-    },
-    {
      "mid": 129026,
      "ev": 1940,
      "leiras": "Dráva utca 12. III. emelet, a felvétel Bánovszky Miklós festőművész műtermében portréfestéshez készült.",
@@ -2134,6 +1885,209 @@ window.FORTEPAN = {
       "makett",
       "Budapest"
      ]
+    },
+    {
+     "mid": 177230,
+     "ev": 1936,
+     "leiras": "Izabella utca 12., bibliai múzeum a kereskedelmi iskolában. Bábel tornyának modellje.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Budapest VII., Magyarország",
+     "cimkek": [
+      "makett",
+      "Budapest"
+     ]
+    },
+    {
+     "mid": 177894,
+     "ev": 1967,
+     "leiras": "Pátzay Pál szobrászművész epreskerti műtermében. Kezében az Antifasiszta tüntetés emléke (alternatív címe: Petőfi / 1942-es emléktábla) Petőfi bronz domborművének gipsz modelljével. Az emléktábla a Budapest V. Petőfi tér 1. számú ház falára került.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Budapest VI., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "műterem"
+     ]
+    },
+    {
+     "mid": 177895,
+     "ev": 1964,
+     "leiras": "Pátzay Pál szobrászművész epreskerti műtermében a Felszabadulási emlékmű (később Debreceni család) című alkotásának agyag modelljén dolgozik. Később a bronzba öntött szobor Debrecenben került felállításra.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Budapest VI., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "műterem",
+      "szoborterv"
+     ]
+    },
+    {
+     "mid": 179066,
+     "ev": 1961,
+     "leiras": "Holt-Tisza, Németh József festőművész portrét készít.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Hódmezővásárhely, Magyarország",
+     "cimkek": [
+      "festő",
+      "csónak",
+      "modell"
+     ]
+    },
+    {
+     "mid": 180164,
+     "ev": 1966,
+     "leiras": "Pátzay Pál szobrászművész epreskerti műtermében. Kezében az Antifasiszta tüntetés emléke (alternatív címe: Petőfi / 1942-es emléktábla) Petőfi bronz domborművének gipsz modelljével. Az emléktábla a Budapest V. Petőfi tér 1. számú ház falára került.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Budapest VI., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "műterem"
+     ]
+    },
+    {
+     "mid": 180227,
+     "ev": 1967,
+     "leiras": "a BNV területe, a Szovjet tudomány és technika 50 éve jubileumi kiállítása 1967. szeptember 1-24. A Luna–9 modellje, az űrszonda tetején a leszálló modullal. Háttérben a Proton-1 tudományos műhold, űrlaboratórium.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Budapest XIV., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "űrhajó",
+      "makett"
+     ]
+    },
+    {
+     "mid": 180228,
+     "ev": 1967,
+     "leiras": "a BNV területe, a Szovjet tudomány és technika 50 éve jubileumi kiállítása 1967. szeptember 1-24. Fenn az első szputnyik mása, jobbra a Proton-1 tudományos műhold, űrlaboratórium. Balra a háttérben a Luna–9 modellje.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Budapest XIV., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "űrhajó",
+      "makett"
+     ]
+    },
+    {
+     "mid": 180234,
+     "ev": 1967,
+     "leiras": "a BNV területe, a Szovjet tudomány és technika 50 éve jubileumi kiállítása 1967. szeptember 1-24. A Luna–9 modellje, az űrszonda tetején a leszálló modullal. Háttérben a Proton-1 tudományos műhold, űrlaboratórium.",
+     "adomanyozo": "Bojár Sándor",
+     "szerzo": "",
+     "hely": "Budapest XIV., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "űrhajó",
+      "makett"
+     ]
+    },
+    {
+     "mid": 185888,
+     "ev": 1964,
+     "leiras": "Körrepülő Modellek Világbajnoksága, 1964. július 28. - augusztus 2. Bill Wisniewski amerikai modellező, a világbajnok.",
+     "adomanyozo": "MHSZ",
+     "szerzo": "",
+     "hely": "Budapest XI., Magyarország",
+     "cimkek": [
+      "Budapest"
+     ]
+    },
+    {
+     "mid": 185901,
+     "ev": 1967,
+     "leiras": "sebességi versenyautó modellek Országos Bajnoksága.",
+     "adomanyozo": "MHSZ",
+     "szerzo": "",
+     "hely": "Budapest XI., Magyarország",
+     "cimkek": [
+      "Budapest"
+     ]
+    },
+    {
+     "mid": 193627,
+     "ev": 1965,
+     "leiras": "modellezők.",
+     "adomanyozo": "Gábor Viktor",
+     "szerzo": "",
+     "hely": "Magyarország",
+     "cimkek": [
+      "kézben tartani",
+      "repülőgépmodell",
+      "bőr sapka",
+      "motoros szemüveg"
+     ]
+    },
+    {
+     "mid": 196999,
+     "ev": 1981,
+     "leiras": "Városmajor utca 35-37., Budapesti Távbeszélő Igazgatóság Krisztina Távbeszélő Üzem. Az Állami Biztosító CSÉB 80 reklámplakátjához (csoportos élet- és balesetbiztosítás) készített felvétel Bíró Ica modellel.",
+     "adomanyozo": "Tóth József Füles",
+     "szerzo": "",
+     "hely": "Budapest XII., Magyarország",
+     "cimkek": [
+      "színes",
+      "Budapest",
+      "reklámfotó"
+     ]
+    },
+    {
+     "mid": 197002,
+     "ev": 1985,
+     "leiras": "a felvétel a Casco biztosítás reklámplakátjához, Clavier Charlotte vietnámi modellel készült.",
+     "adomanyozo": "Tóth József Füles",
+     "szerzo": "",
+     "hely": "Budapest, Magyarország",
+     "cimkek": [
+      "reklámfotó",
+      "színes"
+     ]
+    },
+    {
+     "mid": 198140,
+     "ev": 1985,
+     "leiras": "Gyémánt László festőművész műtermében, Molnár Csilla szépségkirálynőről készít festményt.",
+     "adomanyozo": "Szalay Zoltán",
+     "szerzo": "",
+     "hely": "Magyarország",
+     "cimkek": [
+      "szépségverseny",
+      "szépségkirálynő",
+      "műterem",
+      "portré",
+      "alkotás",
+      "festészet",
+      "modell"
+     ]
+    },
+    {
+     "mid": 198400,
+     "ev": 1967,
+     "leiras": "Budavári Palota (korábban Királyi Palota), a Magyar Nemzeti Galéria kiállítása a Budapesti Történeti Múzeum kiállítótermében. Előtérben Segesdi György Szegeden felállított Tanácsköztársasági emlékművvének modellje. Háttérben Ezüst György: Apám című festménye.",
+     "adomanyozo": "Szalay Zoltán",
+     "szerzo": "",
+     "hely": "Budapest I., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "látogatók"
+     ]
+    },
+    {
+     "mid": 199178,
+     "ev": 1968,
+     "leiras": "Kossuth utca 5., Cipő modellház, jobbra a Gambrinus köz bejárata.",
+     "adomanyozo": "Szalay Zoltán",
+     "szerzo": "",
+     "hely": "Debrecen, Magyarország",
+     "cimkek": [
+      "este",
+      "kirakat"
+     ]
     }
    ]
   },
@@ -2170,7 +2124,7 @@ window.FORTEPAN = {
      "cimkek": [
       "színes",
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2183,7 +2137,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divat",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2196,7 +2150,7 @@ window.FORTEPAN = {
      "hely": "Budapest XXII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2209,7 +2163,7 @@ window.FORTEPAN = {
      "hely": "Budapest XXII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2222,7 +2176,7 @@ window.FORTEPAN = {
      "hely": "Budapest XXII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest",
       "Márka-márka"
      ]
@@ -2237,7 +2191,7 @@ window.FORTEPAN = {
      "cimkek": [
       "nők",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest",
       "Május 1 Ruhagyár"
      ]
@@ -2255,7 +2209,7 @@ window.FORTEPAN = {
       "dekoráció",
       "divatbemutató",
       "kifutó",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2267,7 +2221,7 @@ window.FORTEPAN = {
      "hely": "Komárom, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2280,7 +2234,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divat",
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2294,7 +2248,7 @@ window.FORTEPAN = {
       "divat",
       "hölgy",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "blézer",
       "overall"
      ]
@@ -2355,7 +2309,7 @@ window.FORTEPAN = {
      "hely": "Budapest VI., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2368,7 +2322,7 @@ window.FORTEPAN = {
      "hely": "Budapest VI., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2381,7 +2335,7 @@ window.FORTEPAN = {
      "hely": "Budapest VI., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2394,7 +2348,7 @@ window.FORTEPAN = {
      "hely": "Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2406,7 +2360,7 @@ window.FORTEPAN = {
      "hely": "Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "zsebredugott kéz",
       "modern design"
      ]
@@ -2420,7 +2374,7 @@ window.FORTEPAN = {
      "hely": "Szentendre, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2444,7 +2398,7 @@ window.FORTEPAN = {
      "cimkek": [
       "fürdőruha",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "divatáru"
      ]
     },
@@ -2458,7 +2412,7 @@ window.FORTEPAN = {
      "cimkek": [
       "nemzetközi vásár",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Hungarotex"
      ]
     },
@@ -2472,7 +2426,7 @@ window.FORTEPAN = {
      "cimkek": [
       "nemzetközi vásár",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Hungarotex"
      ]
     },
@@ -2487,7 +2441,7 @@ window.FORTEPAN = {
       "nemzetközi vásár",
       "trapéznadrág",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Hungarotex"
      ]
     },
@@ -2501,7 +2455,7 @@ window.FORTEPAN = {
      "cimkek": [
       "nemzetközi vásár",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Hungarotex"
      ]
     },
@@ -2514,7 +2468,7 @@ window.FORTEPAN = {
      "hely": "",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2526,7 +2480,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2538,7 +2492,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2551,7 +2505,7 @@ window.FORTEPAN = {
      "cimkek": [
       "trombita",
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2563,7 +2517,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2575,7 +2529,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2587,7 +2541,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2599,7 +2553,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2611,7 +2565,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2623,7 +2577,7 @@ window.FORTEPAN = {
      "hely": "Budapest, Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2650,7 +2604,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divat",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2664,7 +2618,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divat",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2678,7 +2632,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divat",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2691,7 +2645,7 @@ window.FORTEPAN = {
      "hely": "Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2703,7 +2657,7 @@ window.FORTEPAN = {
      "hely": "Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -2738,7 +2692,7 @@ window.FORTEPAN = {
      "hely": "Budapest XII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Ibusz",
       "Budapest"
      ]
@@ -2752,7 +2706,7 @@ window.FORTEPAN = {
      "hely": "Budapest XII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2765,7 +2719,7 @@ window.FORTEPAN = {
      "hely": "Budapest XII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2778,7 +2732,7 @@ window.FORTEPAN = {
      "hely": "Budapest XII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2791,7 +2745,7 @@ window.FORTEPAN = {
      "hely": "Budapest XII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest",
       "mikrofonállvány"
      ]
@@ -2805,7 +2759,7 @@ window.FORTEPAN = {
      "hely": "Budapest XII., Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest",
       "mikrofonállvány"
      ]
@@ -2843,7 +2797,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divat",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "Budapest"
      ]
     },
@@ -2857,7 +2811,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divat",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "kifutó"
      ]
     },
@@ -2869,7 +2823,7 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Budapest V., Magyarország",
      "cimkek": [
-      "manöken",
+      "fotómodell",
       "divatbemutató",
       "rajtszám",
       "Budapest"
@@ -2883,7 +2837,7 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Budapest V., Magyarország",
      "cimkek": [
-      "manöken",
+      "fotómodell",
       "divatbemutató",
       "fürdőruha",
       "bikini",
@@ -2898,7 +2852,7 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Budapest V., Magyarország",
      "cimkek": [
-      "manöken",
+      "fotómodell",
       "divatbemutató",
       "rajtszám",
       "bikini",
@@ -2915,7 +2869,7 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Budapest V., Magyarország",
      "cimkek": [
-      "manöken",
+      "fotómodell",
       "divatbemutató",
       "rajtszám",
       "fürdőruha",
@@ -2986,7 +2940,7 @@ window.FORTEPAN = {
      "hely": "Budapest VII., Magyarország",
      "cimkek": [
       "fürdőruha",
-      "manöken",
+      "fotómodell",
       "kifutó",
       "divatbemutató",
       "napernyő",
@@ -3001,7 +2955,7 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Budapest VII., Magyarország",
      "cimkek": [
-      "manöken",
+      "fotómodell",
       "kifutó",
       "divatbemutató",
       "Budapest",
@@ -3016,7 +2970,7 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Budapest VII., Magyarország",
      "cimkek": [
-      "manöken",
+      "fotómodell",
       "kifutó",
       "divatbemutató",
       "Budapest"
@@ -3042,7 +2996,7 @@ window.FORTEPAN = {
      "hely": "",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -3054,7 +3008,7 @@ window.FORTEPAN = {
      "hely": "Magyarország",
      "cimkek": [
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -3070,7 +3024,7 @@ window.FORTEPAN = {
       "divatáru",
       "divatfotó",
       "divatbemutató",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -3083,7 +3037,7 @@ window.FORTEPAN = {
      "cimkek": [
       "Budapest",
       "fürdőruha",
-      "manöken",
+      "fotómodell",
       "divatbemutató",
       "színes"
      ]
@@ -3097,7 +3051,7 @@ window.FORTEPAN = {
      "hely": "Budapest IX., Magyarország",
      "cimkek": [
       "Budapest",
-      "manöken",
+      "fotómodell",
       "divatbemutató",
       "Best of",
       "színes"
@@ -3112,7 +3066,7 @@ window.FORTEPAN = {
      "hely": "Budapest IX., Magyarország",
      "cimkek": [
       "Budapest",
-      "manöken",
+      "fotómodell",
       "divatbemutató",
       "esernyő",
       "színes"
@@ -3166,7 +3120,7 @@ window.FORTEPAN = {
      "cimkek": [
       "kifutó",
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "sportcsarnok"
      ]
     },
@@ -3243,7 +3197,7 @@ window.FORTEPAN = {
      "hely": "",
      "cimkek": [
       "divatbemutató",
-      "manöken",
+      "fotómodell",
       "ékszer"
      ]
     },
@@ -3257,7 +3211,7 @@ window.FORTEPAN = {
      "cimkek": [
       "divatbemutató",
       "csíkos ruha",
-      "manöken"
+      "fotómodell"
      ]
     },
     {
@@ -3271,7 +3225,7 @@ window.FORTEPAN = {
       "kabát",
       "divatbemutató",
       "kifutó",
-      "manöken",
+      "fotómodell",
       "kalap",
       "közönség"
      ]
@@ -3281,7 +3235,7 @@ window.FORTEPAN = {
   {
    "nev": "makett",
    "tipus": "cimke",
-   "osszes": 197,
+   "osszes": 164,
    "kepek": [
     {
      "mid": 10485,
@@ -3390,13 +3344,12 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "Magyarország",
      "cimkek": [
-      "modell",
       "kiállítás",
       "makett",
       "hajómodell",
       "autómodell",
       "modellezés",
-      "manöken",
+      "fotómodell",
       "versenyautó"
      ]
     },
@@ -3427,42 +3380,6 @@ window.FORTEPAN = {
      "cimkek": [
       "autóbusz",
       "makett"
-     ]
-    },
-    {
-     "mid": 26436,
-     "ev": 1969,
-     "leiras": "Belső-tó. A Palma Gumigyár reklámfotója.",
-     "adomanyozo": "Ferencvárosi Helytörténeti Gyűjtemény",
-     "szerzo": "",
-     "hely": "Tihany, Magyarország",
-     "cimkek": [
-      "reklám",
-      "színes",
-      "gumimatrac",
-      "csónak",
-      "szalmakalap",
-      "modell",
-      "vízpart",
-      "manöken"
-     ]
-    },
-    {
-     "mid": 26438,
-     "ev": 1969,
-     "leiras": "A Palma Gumigyár reklámfotója.",
-     "adomanyozo": "Ferencvárosi Helytörténeti Gyűjtemény",
-     "szerzo": "",
-     "hely": "Magyarország",
-     "cimkek": [
-      "reklám",
-      "hajó",
-      "fürdőruha",
-      "színes",
-      "gumimatrac",
-      "stég",
-      "modell",
-      "vízpart"
      ]
     },
     {
@@ -3644,39 +3561,6 @@ window.FORTEPAN = {
       "riporter",
       "Budapest",
       "politikus"
-     ]
-    },
-    {
-     "mid": 45510,
-     "ev": 1970,
-     "leiras": "síugró sánc. Mamusits Márta és Radnóti Lászlóné manökenek.",
-     "adomanyozo": "Schiffer Pál",
-     "szerzo": "",
-     "hely": "Oslo-Holmenkollen, Norvégia",
-     "cimkek": [
-      "divat",
-      "modell",
-      "síugrás",
-      "síelés",
-      "manöken",
-      "esőkabát"
-     ]
-    },
-    {
-     "mid": 50283,
-     "ev": 1969,
-     "leiras": "Színészek-Újságírók Rangadó (SZÚR), jobbra Korda György énekes.",
-     "adomanyozo": "Nagy Gyula",
-     "szerzo": "",
-     "hely": "Budapest XIV., Magyarország",
-     "cimkek": [
-      "divat",
-      "fürdőruha",
-      "teherautó",
-      "modell",
-      "manöken",
-      "Budapest",
-      "pódiumautó"
      ]
     },
     {
@@ -3942,66 +3826,8 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "",
      "cimkek": [
-      "modell",
-      "kémiai kötés"
-     ]
-    },
-    {
-     "mid": 87713,
-     "ev": 1972,
-     "leiras": "Express Diák és Ifjúsági Üdülőtábor, Találkozó-emlékmű (Kucs Béla, 1970.).",
-     "adomanyozo": "Urbán Tamás",
-     "szerzo": "",
-     "hely": "Verőce, Magyarország",
-     "cimkek": [
-      "modell",
-      "szobor",
-      "manöken",
-      "napozás"
-     ]
-    },
-    {
-     "mid": 89266,
-     "ev": 1979,
-     "leiras": "Veress Endre utca - Páfrány utca sarok, a Mecseki Ércbányászati Vállalat Autómodellező Klubjának pályája, az I. Magyar Rádióirányítású Autómodell Bajnokság 1979 október 15-16-án.",
-     "adomanyozo": "Urbán Tamás",
-     "szerzo": "",
-     "hely": "Pécs, Magyarország",
-     "cimkek": [
-      "modell",
-      "autómodell",
-      "versenyautó"
-     ]
-    },
-    {
-     "mid": 89267,
-     "ev": 1979,
-     "leiras": "Veress Endre utca - Páfrány utca sarok, a Mecseki Ércbányászati Vállalat Autómodellező Klubjának pályája, az I. Magyar Rádióirányítású Autómodell Bajnokság 1979 október 15-16-án.",
-     "adomanyozo": "Urbán Tamás",
-     "szerzo": "",
-     "hely": "Pécs, Magyarország",
-     "cimkek": [
-      "verseny",
-      "modell",
-      "autómodell",
-      "rajtszám",
-      "modellezés",
-      "zsebredugott kéz",
-      "karba tett kéz",
-      "versenyautó"
-     ]
-    },
-    {
-     "mid": 89268,
-     "ev": 1979,
-     "leiras": "Veress Endre utca - Páfrány utca sarok, a Mecseki Ércbányászati Vállalat Autómodellező Klubjának pályája, az I. Magyar Rádióirányítású Autómodell Bajnokság 1979 október 15-16-án.",
-     "adomanyozo": "Urbán Tamás",
-     "szerzo": "",
-     "hely": "Pécs, Magyarország",
-     "cimkek": [
-      "modell",
-      "autómodell",
-      "versenyautó"
+      "kémiai kötés",
+      "makett"
      ]
     },
     {
@@ -4242,7 +4068,6 @@ window.FORTEPAN = {
      "hely": "Magyarország",
      "cimkek": [
       "politika",
-      "modell",
       "makett",
       "Hámán Kató-ábrázolás",
       "műterem"
@@ -4278,24 +4103,6 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 113873,
-     "ev": 1959,
-     "leiras": "Glatz Henrik utca, Motel. Dévényi Cecília színművésznő, koreográfus.",
-     "adomanyozo": "Bauer Sándor",
-     "szerzo": "",
-     "hely": "Siófok, Magyarország",
-     "cimkek": [
-      "reklám",
-      "modell",
-      "nő",
-      "manöken",
-      "pöttyös ruha",
-      "fürdőruha",
-      "naptár",
-      "pin-up"
-     ]
-    },
-    {
      "mid": 114731,
      "ev": 1953,
      "leiras": "a maketten Weiner Tibor építészmérnök, Dunaújváros (Sztálinváros) első főépítészének munkája, a főtér beépítésének terve.",
@@ -4306,85 +4113,6 @@ window.FORTEPAN = {
       "műszaki rajz",
       "makett",
       "építészet"
-     ]
-    },
-    {
-     "mid": 117049,
-     "ev": 1958,
-     "leiras": "a Duna a Széchenyi Lánchíd közelében, divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest, Magyarország",
-     "cimkek": [
-      "kesztyű",
-      "modell",
-      "gőzhajó",
-      "táska",
-      "Szabadság/Zsófia/Zsófia herczegnő hajó",
-      "nyári ruha",
-      "manöken"
-     ]
-    },
-    {
-     "mid": 117050,
-     "ev": 1958,
-     "leiras": "a Duna a Széchenyi Lánchíd közelében, divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest, Magyarország",
-     "cimkek": [
-      "modell",
-      "lány",
-      "nyári ruha",
-      "manöken",
-      "mentőöv"
-     ]
-    },
-    {
-     "mid": 117051,
-     "ev": 1958,
-     "leiras": "divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest, Magyarország",
-     "cimkek": [
-      "fürdőruha",
-      "modell",
-      "filmkamera",
-      "manöken"
-     ]
-    },
-    {
-     "mid": 117052,
-     "ev": 1958,
-     "leiras": "a Duna a Hajógyári-sziget közelében. Divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest III., Magyarország",
-     "cimkek": [
-      "matróz",
-      "modell",
-      "Budapest",
-      "nyári ruha",
-      "manöken",
-      "szőkehajú"
-     ]
-    },
-    {
-     "mid": 117053,
-     "ev": 1958,
-     "leiras": "a Duna a Margit híd közelében, jobbra a Vidra utca - Árpád fejedelem útja sarkán a Reuma (később Budai Irgalmasrendi) Kórház. Divatbemutató a Szabadság sétahajó fedélzetén.",
-     "adomanyozo": "FSZEK Budapest Gyűjtemény / Sándor György",
-     "szerzo": "Sándor György",
-     "hely": "Budapest II., Magyarország",
-     "cimkek": [
-      "fürdőruha",
-      "modell",
-      "filmkamera",
-      "Budapest",
-      "manöken",
-      "mentőöv",
-      "szőkehajú"
      ]
     },
     {
@@ -4414,7 +4142,7 @@ window.FORTEPAN = {
       "hajviselet",
       "bross",
       "képkeret",
-      "manöken",
+      "fotómodell",
       "szőkehajú"
      ]
     },
@@ -4431,7 +4159,7 @@ window.FORTEPAN = {
       "modell",
       "fejkendő",
       "képkeret",
-      "manöken",
+      "fotómodell",
       "szőkehajú"
      ]
     },
@@ -4877,7 +4605,6 @@ window.FORTEPAN = {
      "szerzo": "",
      "hely": "",
      "cimkek": [
-      "modell",
       "makett",
       "vasútmodell",
       "televíziózás"
@@ -5162,20 +4889,6 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 185388,
-     "ev": 1960,
-     "leiras": "",
-     "adomanyozo": "Kende János",
-     "szerzo": "",
-     "hely": "",
-     "cimkek": [
-      "játékautó",
-      "modell",
-      "gyűjtemény",
-      "felülnézet"
-     ]
-    },
-    {
      "mid": 190002,
      "ev": 1952,
      "leiras": "a Budapest XIV., a Kerepesi úti - Hungária körúti metró és a gödöllői HÉV közös végállomásának makettje.",
@@ -5282,48 +4995,250 @@ window.FORTEPAN = {
      ]
     },
     {
-     "mid": 207428,
-     "ev": 1967,
-     "leiras": "",
-     "adomanyozo": "FŐFOTÓ",
-     "szerzo": "",
-     "hely": "",
-     "cimkek": [
-      "fürdőruha",
-      "modell",
-      "divatfotózás",
-      "manöken",
-      "szalmakalap"
-     ]
-    },
-    {
-     "mid": 207544,
-     "ev": 1967,
-     "leiras": "",
-     "adomanyozo": "FŐFOTÓ",
-     "szerzo": "",
-     "hely": "",
-     "cimkek": [
-      "fürdőruha",
-      "modell",
-      "divatfotózás",
-      "manöken",
-      "szalmakalap",
-      "színes"
-     ]
-    },
-    {
-     "mid": 207733,
-     "ev": 1968,
-     "leiras": "",
+     "mid": 207933,
+     "ev": 1969,
+     "leiras": "Kecskemét, a Dobó István körút - Petőfi Sándor utca - Deák Ferenc tér környéki városközpont, az egyik rendezési terv alapján készített makett.",
      "adomanyozo": "FŐFOTÓ",
      "szerzo": "",
      "hely": "Magyarország",
      "cimkek": [
+      "makett",
+      "lakótelep"
+     ]
+    },
+    {
+     "mid": 212507,
+     "ev": 1972,
+     "leiras": "Örs vezér tere / Fehér út metróvégállomás.",
+     "adomanyozo": "Fortepan/Album057",
+     "szerzo": "",
+     "hely": "Budapest X., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "térkép",
+      "címer",
+      "makett",
+      "metró"
+     ]
+    },
+    {
+     "mid": 214436,
+     "ev": 1970,
+     "leiras": "",
+     "adomanyozo": "FŐFOTÓ",
+     "szerzo": "",
+     "hely": "",
+     "cimkek": [
+      "makett",
+      "madártávlat",
+      "nyaraló",
+      "színes"
+     ]
+    },
+    {
+     "mid": 214828,
+     "ev": 1970,
+     "leiras": "makett Újpest - városközpont egyik átépítési tervéről.",
+     "adomanyozo": "FŐFOTÓ",
+     "szerzo": "",
+     "hely": "Budapest IV., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "makett"
+     ]
+    },
+    {
+     "mid": 215353,
+     "ev": 1971,
+     "leiras": "a Képzőművészeti Kivitelező Vállalat makettkészítő üzemének kivitelezésében készült, 1:500 arányú modell, a Budapest-makett részlete. Fent a Mátyás templom, a Halászbástya és a Hilton szálló.",
+     "adomanyozo": "FŐFOTÓ",
+     "szerzo": "",
+     "hely": "Budapest, Magyarország",
+     "cimkek": [
+      "makett",
+      "templom",
+      "vár",
+      "várnegyed",
+      "színes"
+     ]
+    },
+    {
+     "mid": 217250,
+     "ev": 1984,
+     "leiras": "Váci út - Róbert Károly körút sarok, Dalmy Tibor kormánybiztos (világos zakóban) tájékoztatja Kádár Jánost a Magyar Szocialista Munkáspárt vezetőjét az Árpád hídi közlekedési rendszer építéséről. Közöttük Bornemissza Sándor kerületi tanácselnök, balra Maróthy László. Kádár Jánostól jobbra kigombolt ",
+     "adomanyozo": "Fortepan/Album059",
+     "szerzo": "",
+     "hely": "Budapest XIII., Magyarország",
+     "cimkek": [
+      "híres ember",
+      "építkezés",
+      "mikrofon",
+      "makett",
+      "Budapest"
+     ]
+    },
+    {
+     "mid": 219151,
+     "ev": 1962,
+     "leiras": "a felvétel az Üllői út 121-es számú ház körfolyosóján készült.",
+     "adomanyozo": "Krantz Károly",
+     "szerzo": "",
+     "hely": "Budapest IX., Magyarország",
+     "cimkek": [
+      "űrhajó",
+      "gang",
+      "makett",
+      "Budapest"
+     ]
+    },
+    {
+     "mid": 219152,
+     "ev": 1962,
+     "leiras": "a felvétel az Üllői út 121-es számú ház körfolyosóján készült.",
+     "adomanyozo": "Krantz Károly",
+     "szerzo": "",
+     "hely": "Budapest IX., Magyarország",
+     "cimkek": [
+      "űrhajó",
+      "gang",
+      "makett",
+      "Budapest"
+     ]
+    },
+    {
+     "mid": 219153,
+     "ev": 1962,
+     "leiras": "a felvétel az Üllői út 121-es számú ház körfolyosóján készült.",
+     "adomanyozo": "Krantz Károly",
+     "szerzo": "",
+     "hely": "Budapest IX., Magyarország",
+     "cimkek": [
+      "jelmez",
+      "makett",
+      "űrhajó",
+      "űrhajós",
+      "Best of",
+      "gang",
+      "Budapest"
+     ]
+    },
+    {
+     "mid": 219353,
+     "ev": 1959,
+     "leiras": "",
+     "adomanyozo": "Krantz Károly",
+     "szerzo": "",
+     "hely": "",
+     "cimkek": [
+      "színes",
+      "vaskályha",
+      "makett",
+      "kályha",
+      "játékautó"
+     ]
+    },
+    {
+     "mid": 220906,
+     "ev": 1966,
+     "leiras": "Baross utca 76., KPM Autóközlekedési Tanintézet, Kalivoda Alajos, közlekedési oktatókönyvek szerzője.",
+     "adomanyozo": "Jakucs János",
+     "szerzo": "Kalivoda Alajos",
+     "hely": "Budapest VIII., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "Best of",
+      "makett",
+      "iskolai tábla"
+     ]
+    },
+    {
+     "mid": 220910,
+     "ev": 1965,
+     "leiras": "",
+     "adomanyozo": "Jakucs János",
+     "szerzo": "Kalivoda Alajos",
+     "hely": "",
+     "cimkek": [
+      "makett"
+     ]
+    },
+    {
+     "mid": 221902,
+     "ev": 1972,
+     "leiras": "Strada Constantin Brâncuși, kalappal a kezében Kádár János a Magyar Szocialista Munkáspárt vezetője, Nicolae Ceaușescu román pártvezető mutatja az új városrész, a Titán lakótelep makettjét. Jobbra zsebredugott kézzel Fock Jenő miniszterelnök, tőle jobbra a szemüveges Vályi Péter a Minisztertanács el",
+     "adomanyozo": "Árgyelán Ágnes",
+     "szerzo": "",
+     "hely": "Bukarest, Románia",
+     "cimkek": [
+      "híres ember",
+      "kalap",
+      "makett",
+      "kalap kézben"
+     ]
+    },
+    {
+     "mid": 222003,
+     "ev": 1950,
+     "leiras": "a Magyar Repülő Szövetség Sztálinnak küldött ajándéka. Plexiglasból készült stilizált Kreml előtt Sztálin mellszobra és egy magyar tervezésú vitorlázórepülőgép miniatűrje.",
+     "adomanyozo": "Nasztanovics Ferenc",
+     "szerzo": "",
+     "hely": "Magyarország",
+     "cimkek": [
+      "Sztálin ábrázolás",
+      "repülés",
+      "makett",
+      "porcelán"
+     ]
+    },
+    {
+     "mid": 222066,
+     "ev": 1950,
+     "leiras": "",
+     "adomanyozo": "Nasztanovics Ferenc",
+     "szerzo": "",
+     "hely": "",
+     "cimkek": [
+      "makett",
+      "repülés",
+      "országház",
+      "MHSZ"
+     ]
+    },
+    {
+     "mid": 229523,
+     "ev": 1937,
+     "leiras": "Ybl Miklós tér, a felvétel a Várkert Bazár déli bazársorán lévő műteremben készült. Balra Palotai Gyula szobrászművész.",
+     "adomanyozo": "Zimre Zsuzsa",
+     "szerzo": "",
+     "hely": "Budapest I., Magyarország",
+     "cimkek": [
+      "Budapest",
+      "hárman",
+      "alkotás",
       "modell",
-      "reklámfotó",
-      "játékautó",
-      "gyűjtemény"
+      "mellszobor"
+     ]
+    },
+    {
+     "mid": 229699,
+     "ev": 1975,
+     "leiras": "a 13. kerületi pártház makettje. Az épület terveit Virág Csaba és Pázmándi Margit építészek készítették az Általános Épülettervező Vállalat (ÁÉTV) megrendelésére.",
+     "adomanyozo": "Ladinek Viktor",
+     "szerzo": "",
+     "hely": "Budapest, Magyarország",
+     "cimkek": [
+      "makett"
+     ]
+    },
+    {
+     "mid": 234756,
+     "ev": 1968,
+     "leiras": "",
+     "adomanyozo": "Hegyvidéki Helytörténeti Gyűjtemény",
+     "szerzo": "",
+     "hely": "",
+     "cimkek": [
+      "makett"
      ]
     }
    ]
