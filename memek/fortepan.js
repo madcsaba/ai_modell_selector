@@ -1,7 +1,7 @@
 // Automatikusan generálva (memek/fortepan.mjs a memek/fortepan.json alapján). Ne szerkeszd kézzel.
 // Képek: Fortepan (fortepan.hu), CC BY-SA 3.0. Forrásmegjelölés: Fortepan / adományozó neve.
 window.FORTEPAN = {
- "lekerve": "2026-12-07",
+ "lekerve": "2026-12-14",
  "keresesek": [
   {
    "nev": "modell",
